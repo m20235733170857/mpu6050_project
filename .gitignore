@@ -1,0 +1,22 @@
+# Kernel module build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+.*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+
+# Device tree overlay build output
+*.dtbo
+
+# Userspace app build output (adjust to your binary name)
+userspace/read_mpu6050_iio
+
+# Editor / OS files
+.vscode/
+.cache/
+compile_commands.json
+.DS_Store

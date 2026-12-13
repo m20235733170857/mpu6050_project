@@ -1,0 +1,2 @@
+obj-m += mpu6050_iio.o
+mpu6050_iio-y := mpu6050_core.o mpu6050.o mpu6050_buffer.o
